@@ -2,12 +2,12 @@
 
 (I think) everyone's familiar with the classic game of Snake. If you had a Nokia phone in the 90s, you definitely played it.
 
-I wanted to create an interesting and unique challenge for my team of developers as part of our weekly 'Coding Dojo' - and decided to create a Snake battle arena. (Watch an example here: [[https://youtu.be/EW4ai7mG1Uc][BattleSnake (YouTube)]])
+I wanted to create an interesting and unique challenge for my team of developers as part of our weekly 'Coding Dojo' - and decided to create a Snake battle arena. /Watch an example here: [[https://youtu.be/EW4ai7mG1Uc][BattleSnake (YouTube)]]/
 
 I designed an interface they each had to inherit, and then using that interface would provide instructions on how their Snake would on every iteration.
 
 It was really fun and rewarding, and I decide to release the engine for anyone who wants to conduct their own exercise.
 
-Use it with your teams, hackathon ice-breakers, or any other team-building set up.
+*Use it with your teams, hackathon ice-breakers, or any other team-building set up.*
 
 [[https://github.com/alishahnovin/BattleSnake/blob/master/battlesnake.gif]]
